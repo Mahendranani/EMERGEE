@@ -1,0 +1,879 @@
+/* EMERGE Landing Page Styles */
+
+:root {
+  --em-blue: #12a2fb;
+  --em-blue-dark: #005cff;
+  --em-blue-mid: #0e7bff;
+  --em-text-dark: #0f172a;
+  --em-gray-600: #4b5563;
+  --em-white: #ffffff;
+}
+
+.em-page {
+  background-color: #ffffff;
+  color: var(--em-text-dark);
+  scroll-behavior: smooth;
+}
+
+.em-section {
+  padding: 96px 0;
+}
+
+.em-container {
+  width: 100%;
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+/* Fade-up scroll animation */
+.em-animate {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.em-animate.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .em-animate {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* HERO + NAVBAR */
+
+.em-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(180deg, #06a4ff 0%, #0182ff 45%, #0067f4 100%);
+}
+
+.em-hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url("/Hero-bg.webp") center top / cover no-repeat;
+  opacity: 1;
+  pointer-events: none;
+}
+
+.em-hero-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1928px;
+  padding: 32px 24px 80px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.em-nav {
+  width: 1232px;
+  max-width: 100%;
+  height: 80px;
+  border-radius: 63px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 64px;
+  box-sizing: border-box;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.em-nav-group {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.em-nav-link {
+  position: relative;
+  color: rgba(18, 162, 251, 0.75);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.em-nav-link:hover {
+  color: var(--em-blue);
+}
+
+.em-nav-link--active {
+  color: var(--em-blue);
+}
+
+.em-nav-link--active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 3px;
+  background-color: var(--em-blue);
+  border-radius: 999px;
+}
+
+.em-nav-logo {
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--em-blue);
+  text-decoration: none;
+  line-height: 1.222;
+}
+
+.em-hero-content {
+  margin-top: auto;
+  margin-bottom: auto;
+  text-align: center;
+  color: var(--em-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.em-hero-title {
+  font-size: 72px;
+  line-height: 1.222;
+  font-weight: 600;
+  text-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.em-hero-subtitle {
+  margin-top: 32px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.em-hero-text {
+  margin-top: 16px;
+  max-width: 780px;
+  font-size: 24px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.em-btn-primary {
+  margin-top: 40px;
+  width: 230px;
+  height: 62px;
+  border-radius: 21px;
+  border: none;
+  outline: none;
+  background: #fdfdfd;
+  color: var(--em-blue);
+  font-size: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.em-btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 56px rgba(0, 0, 0, 0.32);
+  background: #ffffff;
+}
+
+/* ABOUT EMERGE 2026 */
+
+.em-about {
+  position: relative;
+  background: linear-gradient(180deg, #06a4ff 0%, #0182ff 45%, #0067f4 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.em-about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.9), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.96));
+}
+
+.em-about .em-container {
+  position: relative;
+  z-index: 1;
+}
+
+.em-about-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.em-about-logo {
+  max-height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.em-about-banner {
+  width: 100%;
+  height: 72px;
+  background-color: var(--em-blue-mid);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.em-about-title {
+  font-size: 32px;
+  letter-spacing: 0.22em;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.em-about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.3fr);
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.em-about-image-wrap {
+  position: relative;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.em-about-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.em-about-text {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #111827;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* WHY THIS FESTIVAL MATTERS */
+
+.em-why {
+  background:
+    url("/whybg.webp") center / cover no-repeat,
+    linear-gradient(180deg, #18a8ff 0%, #015bff 100%);
+  color: #ffffff;
+}
+
+.em-why-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.em-section-title {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.em-section-subtitle {
+  margin-top: 12px;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.em-why-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.em-why-card {
+  background: #ffffff;
+  color: #111827;
+  border-radius: 24px;
+  padding: 28px 32px;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+  text-align: left;
+}
+
+.em-why-number {
+  font-size: 26px;
+  color: var(--em-blue);
+  margin-bottom: 4px;
+}
+
+.em-why-heading {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.em-why-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--em-gray-600);
+}
+
+.em-why-card--wide {
+  grid-column: span 2;
+}
+
+/* SCHEDULE – 3 DAY CARDS */
+
+.em-schedule {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.em-schedule-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.em-schedule-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.em-schedule-card {
+  border-radius: 32px;
+  overflow: hidden;
+  background: #020617;
+  color: #ffffff;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+}
+
+.em-schedule-card-image-wrap {
+  width: 100%;
+  overflow: hidden;
+}
+
+.em-schedule-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.em-schedule-card-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.em-schedule-card-day {
+  font-size: 22px;
+  color: var(--em-blue);
+}
+
+.em-schedule-card-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.em-schedule-card-text {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+}
+
+/* STALL PACKAGES / SPONSORS HERO */
+
+.em-stalls {
+  position: relative;
+  min-height: 100vh;
+  color: #ffffff;
+  background: url("/schedule Overview.webp") center / cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.em-stalls::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.28));
+}
+
+.em-stalls .em-container {
+  position: relative;
+  z-index: 1;
+}
+
+.em-stalls-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 96px auto 80px;
+  color: #ffffff;
+}
+
+.em-stalls-header .em-section-subtitle {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.em-stalls-hero {
+  position: relative;
+  margin-top: 72px;
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+}
+
+.em-stalls-bg {
+  display: none;
+}
+
+.em-stalls-overlay {
+  display: none;
+}
+
+.em-stalls-cards {
+  position: absolute;
+  right: 32px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-end;
+}
+
+.em-stalls-card {
+  width: 260px;
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 24px;
+  padding: 20px 28px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  text-align: left;
+}
+
+.em-stalls-title {
+  font-size: 20px;
+  color: var(--em-blue);
+}
+
+.em-stalls-price {
+  margin-top: 4px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--em-text-dark);
+}
+
+.em-stalls-size {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--em-gray-600);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* BUILD SMART INNOVATION */
+
+.em-build {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.em-build-header {
+  text-align: center;
+}
+
+.em-build-layout {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.em-build-image-wrap {
+  position: relative;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.em-build-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.em-build-text {
+  font-size: 18px;
+  line-height: 1.7;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.em-build-text-strong {
+  font-weight: 600;
+}
+
+.em-btn-secondary {
+  margin-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 32px;
+  height: 52px;
+  border-radius: 24px;
+  border: none;
+  background-color: var(--em-blue);
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.em-btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* OUR PARTNERS */
+
+.em-partners {
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.em-partners-logos {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 40px;
+  align-items: center;
+  justify-items: center;
+}
+
+.em-partner-logo {
+  max-width: 180px;
+  max-height: 70px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.08));
+}
+
+/* CTA – SEE YOU WHERE BIG IDEAS MEET... */
+
+.em-cta {
+  padding: 64px 0;
+  background:
+    url("/see.webp") center / cover no-repeat,
+    linear-gradient(90deg, #1aa6ff 0%, #005cff 100%);
+  color: #ffffff;
+  text-align: center;
+}
+
+.em-cta-inner {
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.em-cta-title {
+  font-size: 32px;
+  line-height: 1.4;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.em-cta-subtitle {
+  margin-top: 24px;
+  font-size: 18px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.em-cta-subtitle + .em-cta-subtitle {
+  margin-top: 8px;
+}
+
+.em-cta-text {
+  margin-top: 16px;
+  font-size: 16px;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+}
+
+/* EMERGE 2024–25 RECAP */
+
+.em-recap {
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.em-recap-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.em-recap-image-wrap {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.em-recap-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* VIDEO SECTION */
+
+.em-video {
+  background-color: #ffffff;
+  padding-top: 0;
+  padding-bottom: 96px;
+}
+
+.em-video-wrapper {
+  width: 100%;
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.em-video-card {
+  position: relative;
+  border-radius: 40px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.em-video-bg {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.em-video-tint {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 77, 204, 0.55), rgba(0, 77, 204, 0.55));
+}
+
+.em-video-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.em-video-play-circle {
+  width: 96px;
+  height: 96px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.4);
+}
+
+.em-video-play-icon {
+  width: 0;
+  height: 0;
+  border-top: 18px solid transparent;
+  border-bottom: 18px solid transparent;
+  border-left: 28px solid var(--em-blue);
+  margin-left: 4px;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+
+@media (max-width: 1200px) {
+  .em-about-layout,
+  .em-build-layout {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .em-hero-inner {
+    padding: 24px 16px 64px;
+  }
+
+  .em-hero-content {
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+
+  .em-hero-title {
+    font-size: 56px;
+  }
+
+  .em-why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .em-schedule-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .em-recap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .em-about-layout,
+  .em-build-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .em-stalls-cards {
+    position: static;
+    padding: 24px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.9), transparent);
+  }
+
+  .em-stalls-card {
+    width: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .em-section {
+    padding: 72px 0;
+  }
+
+  .em-nav {
+    height: auto;
+    padding: 16px 24px;
+    flex-wrap: wrap;
+    row-gap: 16px;
+  }
+
+  .em-nav-group {
+    gap: 24px;
+    font-size: 16px;
+  }
+
+  .em-nav-logo {
+    font-size: 32px;
+    order: -1;
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  .em-hero-title {
+    font-size: 40px;
+  }
+
+  .em-hero-subtitle {
+    margin-top: 16px;
+    font-size: 18px;
+  }
+
+  .em-hero-text {
+    font-size: 16px;
+    max-width: 90%;
+  }
+
+  .em-btn-primary {
+    width: 200px;
+    height: 54px;
+    font-size: 18px;
+    margin-top: 24px;
+  }
+
+  .em-why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .em-schedule-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .em-partners-logos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .em-recap-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .em-nav-group {
+    gap: 16px;
+    font-size: 14px;
+  }
+
+  .em-about-banner {
+    height: 64px;
+  }
+
+  .em-about-title {
+    font-size: 24px;
+    letter-spacing: 0.16em;
+  }
+
+  .em-about-text,
+  .em-build-text {
+    font-size: 16px;
+  }
+
+  .em-partners-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .em-cta-title {
+    font-size: 24px;
+  }
+}
