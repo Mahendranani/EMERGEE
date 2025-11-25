@@ -18,7 +18,7 @@ const EmergeAboutSection = () => {
                 <img
                   src={aboutData.imageUrl}
                   alt={aboutData.imageAlt}
-                  className="w-full h-auto object-cover rounded-md"
+                  className="w-full h-auto lg:h-[365px] object-cover rounded-md"
                   onError={(e) => {
                     e.target.onerror = null;
                     e.target.src =

@@ -9,6 +9,12 @@ import FestivalMatters from '@/components/FestiveMatters'
 import ScheduleOverview from '@/components/ScheduleOverview'
 import BuildSmartCard from '@/components/Innovation'
 import PriceOverview from '@/components/PriceOverview'
+import Partners from '@/components/Partners'
+import BeachsideChillBanner from '@/components/BeachsideChillBanner'
+import EmergeRecap from '@/components/Recap'
+import MeetOurTeam from '@/components/Team'
+import Footer from '@/components/Footer'
+import Sponsors from '@/components/Sponsors'
 
 const page = () => {
   return (
@@ -21,6 +27,12 @@ const page = () => {
       <ScheduleOverview />
       <BuildSmartCard />
       <PriceOverview />
+      <Partners />
+      <Sponsors />
+      <BeachsideChillBanner />
+      <EmergeRecap />
+      <MeetOurTeam />
+      <Footer />
     </main>
   )
 }

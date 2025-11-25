@@ -59,7 +59,7 @@ export default function PriceOverview() {
               </h3>
               <p className="text-gray-900">
                 <span className="text-2xl sm:text-3xl font-semibold">RS 8,000</span>
-                <span className="text-lg sm:text-xl ml-2 text-gray-700">5X5 STALL SIZE</span>
+                <span className="text-lg sm:text-xl ml-2 text-gray-700">SI/8</span>
               </p>
             </div>
           </div>

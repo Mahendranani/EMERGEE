@@ -15,10 +15,10 @@ export default function Navbar() {
       lg:rounded-full rounded-xl border border-white/40 shadow-lg
     ">
       <div className="
-        flex items-center justify-evenly 
+        flex items-center lg:justify-evenly justify-between 
         px-5 md:px-10 py-4
       ">
-        <div className="hidden md:flex items-center gap-10 font-medium text-[#004E98]">
+        <div className="hidden md:flex items-center gap-10 font-medium text-[#0f0f0f]">
           <Link href="#about" className="hover:text-[#12A2FB] transition text-lg">
             About us
           </Link>
@@ -34,7 +34,7 @@ export default function Navbar() {
           EMERGE
         </Link>
 
-        <div className="hidden md:flex items-center gap-10 font-medium text-[#004E98]">
+        <div className="hidden md:flex items-center gap-10 font-medium text-[#0f0f0f]">
           <Link href="#sponsors" className="hover:text-[#12A2FB] transition text-lg">
             Sponsors
           </Link>
@@ -56,7 +56,7 @@ export default function Navbar() {
         <div className="
           md:hidden 
           bg-white
-          text-[#004E98] 
+          text-[#0f0f0f] 
           shadow-lg 
           px-6 py-4 
           space-y-4 
