@@ -11,6 +11,7 @@ const bannerData = {
 const BeachsideChillBanner = () => {
   return (
     <section
+    id="contact"
       className="font-sans w-full py-16 sm:py-24 md:py-32 
                         bg-linear-to-br bg-[#12A2FB] 
                         shadow-2xl overflow-hidden"
@@ -38,6 +39,18 @@ const BeachsideChillBanner = () => {
         <p className="mt-8 text-base sm:text-lg text-xl text-white text-opacity-90 font-light tracking-wide max-w-xl mx-auto">
           {bannerData.address}
         </p>
+
+        <div className="w-full flex flex-col justify-center items-center gap-3 py-4">
+          <div className="flex justify-center items-center space-x-4">
+            <p className="text-lg font-semibold">Aditya Swaroop</p>
+            <p className="text-lg font-semibold">99869 24322</p>
+          </div>
+          <div className="flex justify-center items-center space-x-4">
+            <p className="text-lg font-semibold">Aravind Kumar</p>
+            <p className="text-lg font-semibold">98444 68159</p>
+          </div>
+          <p className="text-lg font-semibold">Info@sectioninfin8.org</p>
+        </div>
       </div>
     </section>
   );

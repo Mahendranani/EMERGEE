@@ -18,9 +18,9 @@ export default function MeetOurTeam() {
     {
       id: 2,
       name: "Dr. (Inv) Prof Vishal U S Rao",
-      title: "Principal Scientific Advisor (GoI) ",
+      title: "Principal Scientific Advisor (GoI) - Member ",
       description:
-        "Member Head & Neck Surgeon, Aum Voice Prosthesis Inventor, Innovator, TEDx Speaker",
+        "Head & Neck Surgeon, Aum Voice Prosthesis Inventor, Innovator, TEDx Speaker",
       image: "/team/t2.webp",
     },
     {

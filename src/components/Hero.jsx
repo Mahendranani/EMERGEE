@@ -1,5 +1,6 @@
 import Image from "next/image";
 import bg from "../../public/Hero-bg.webp"
+import Link from "next/link";
 
 export function Hero() {
   return (
@@ -25,9 +26,11 @@ export function Hero() {
           experts and emerging talent together by the coast.
         </p>
 
-        <button className="mt-10 bg-[#FDFDFD] py-3 px-8 rounded-full text-lg font-semibold text-[#12A2FB] shadow-lg">
-          Register Now
+      <Link href={"#contact"}>
+         <button className="mt-10 bg-[#FDFDFD] py-3 px-8 rounded-full text-lg font-semibold text-[#12A2FB] shadow-lg cursor-pointer">
+          Contact Now
         </button>
+      </Link>
       </div>
     </section>
   );
