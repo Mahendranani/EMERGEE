@@ -26,11 +26,11 @@ export function Hero() {
           experts and emerging talent together by the coast.
         </p>
 
-      <Link href={"#contact"}>
-         <button className="mt-10 bg-[#FDFDFD] py-3 px-8 rounded-full text-lg font-semibold text-[#12A2FB] shadow-lg cursor-pointer">
-          Contact Now
-        </button>
-      </Link>
+        <Link href={"#contact"}>
+          <button className="mt-10 bg-[#FDFDFD] py-4 px-10 md:px-12 rounded-full text-base md:text-lg font-semibold text-[#12A2FB] shadow-lg hover:shadow-2xl hover:shadow-blue-500/50 cursor-pointer transition-all duration-300 hover:scale-105 active:scale-95 min-h-[48px] min-w-[140px]">
+            Contact Now
+          </button>
+        </Link>
       </div>
     </section>
   );

@@ -1,3 +1,8 @@
+'use client'
+
+import Link from 'next/link'
+import AnimatedCounter from './AnimatedCounter'
+
 export default function FestivalMatters() {
   return (
     <div className="min-h-screen bg-linear-to-br bg-[#12A2FB] px-4 py-16 sm:px-6 lg:px-8">
@@ -18,7 +23,7 @@ export default function FestivalMatters() {
           {/* Expected Footfall Card */}
           <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-shadow">
             <h2 className="text-4xl sm:text-5xl font-bold text-[#12A2FB] mb-3 font-orbitron">
-              100,000+
+              <AnimatedCounter end={100000} duration={2500} />
             </h2>
             <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 mb-3">
               Expected Footfall
@@ -32,7 +37,7 @@ export default function FestivalMatters() {
           {/* Participants Card */}
           <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-shadow">
             <h2 className="text-4xl sm:text-5xl font-bold text-[#12A2FB] mb-3 font-orbitron">
-              1,000+
+              <AnimatedCounter end={1000} duration={2500} />
             </h2>
             <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 mb-3">
               Participants
@@ -46,7 +51,7 @@ export default function FestivalMatters() {
           {/* Investors Card */}
           <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-shadow">
             <h2 className="text-4xl sm:text-5xl font-bold text-[#12A2FB] mb-3 font-orbitron">
-              50+
+              <AnimatedCounter end={50} duration={2000} />
             </h2>
             <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 mb-3">
               Investors
@@ -63,7 +68,7 @@ export default function FestivalMatters() {
           {/* Mentors Card */}
           <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-shadow">
             <h2 className="text-4xl sm:text-5xl font-bold text-[#12A2FB] mb-3 font-orbitron">
-              100+
+              <AnimatedCounter end={100} duration={2000} />
             </h2>
             <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 mb-3">
               Mentors
@@ -80,11 +85,19 @@ export default function FestivalMatters() {
             <h3 className="text-2xl sm:text-3xl font-bold text-[#12A2FB] mb-4 font-orbitron">
               Free Entry for All Registered Attendees
             </h3>
-            <p className="text-[#1E1E1E] leading-relaxed">
+            <p className="text-[#1E1E1E] leading-relaxed mb-6">
               Open access for all attendees, plus official e-certificates for
               workshops and pitches. A simple, zero-cost way to learn, network,
               and build your professional profile.
             </p>
+            <Link
+              href="https://docs.google.com/forms/d/e/1FAIpQLScRQKG3ziv3tK8nowyy6s6nYCXTOiHk9-hsSz-ctQuUzEdizA/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block bg-[#12A2FB] text-white font-semibold px-8 py-3 rounded-full hover:bg-[#0E8BD9] transition-all duration-300 transform hover:scale-105 shadow-md hover:shadow-xl"
+            >
+              Contact Us
+            </Link>
           </div>
         </div>
       </div>

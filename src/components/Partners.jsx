@@ -8,11 +8,13 @@ import p3 from "../../public/partners/p3.webp";
 import p4 from "../../public/partners/p4.webp";
 import p5 from "../../public/partners/p5.webp";
 import p6 from "../../public/partners/p6.webp";
+import p7 from "../../public/partners/p7.webp";
+import p8 from "../../public/partners/p8.webp";
 
 export default function Partners() {
   return (
     <section id="partners" className="py-20 bg-white text-black">
-      
+
       <h2 className="text-center text-4xl md:text-5xl font-orbitron font-bold tracking-wide text-[#12A2FB]">
         OUR PARTNERS
       </h2>
@@ -36,6 +38,8 @@ export default function Partners() {
         <Image src={p4} alt="partner 4" className="w-32 sm:w-40" />
         <Image src={p5} alt="partner 5" className="w-28 sm:w-36" />
         <Image src={p6} alt="partner 6" className="w-32 sm:w-40" />
+        <Image src={p7} alt="partner 7" className="w-32 sm:w-40" />
+        <Image src={p8} alt="partner 8" className="w-32 sm:w-40" />
       </div>
 
     </section>

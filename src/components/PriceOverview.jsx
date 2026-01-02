@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import bg from "../../public/scheduleOverview.webp"
 
 export default function PriceOverview() {
@@ -19,12 +20,11 @@ export default function PriceOverview() {
           {/* Header Section */}
           <div className="text-center mb-16 lg:mb-24">
             <h1 className="text-4xl sm:text-5xl font-orbitron lg:text-6xl font-bold text-white mb-6 tracking-wider">
-              SCHEDULE OVERVIEW
+              BOOK A STALL TO SHOWCASE YOUR STARTUP
             </h1>
             <p className="text-base sm:text-lg lg:text-xl text-white max-w-4xl mx-auto leading-relaxed">
-              Three days designed for learning, pitching, and meaningful connections, with every
-              session focused on helping founders gain clarity, confidence, and real
-              opportunities.
+              Exhibit your project or business at the festival. Meet clients, investors, and
+              supporters while gaining visibility in front of thousands of attendees.
             </p>
           </div>
 
@@ -61,6 +61,18 @@ export default function PriceOverview() {
                 <span className="text-2xl sm:text-3xl font-semibold">RS 8,000</span>
                 <span className="text-lg sm:text-xl ml-2 text-gray-700">SI/8</span>
               </p>
+            </div>
+
+            {/* CTA Button */}
+            <div className="mt-12 text-center">
+              <Link
+                href="https://docs.google.com/forms/d/e/1FAIpQLScRQKG3ziv3tK8nowyy6s6nYCXTOiHk9-hsSz-ctQuUzEdizA/viewform"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block bg-white text-[#12A2FB] font-bold font-orbitron px-10 py-4 rounded-full hover:bg-[#12A2FB] hover:text-white transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-3xl text-lg sm:text-xl border-2 border-white"
+              >
+                Book Now
+              </Link>
             </div>
           </div>
         </div>

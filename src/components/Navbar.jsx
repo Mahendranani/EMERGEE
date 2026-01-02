@@ -19,26 +19,26 @@ export default function Navbar() {
         px-5 md:px-10 py-4
       ">
         <div className="hidden md:flex items-center gap-10 font-medium text-[#0f0f0f]">
-          <Link href="#about" className="hover:text-[#12A2FB] transition text-lg">
+          <Link href="/#about" className="hover:text-[#12A2FB] transition text-lg">
             About us
           </Link>
-          <Link href="#partners" className="hover:text-[#12A2FB] transition text-lg">
+          <Link href="/#partners" className="hover:text-[#12A2FB] transition text-lg">
             Partners
           </Link>
         </div>
 
         <Link
-          href="#"
+          href="/"
           className="text-2xl md:text-3xl font-orbitron font-bold tracking-widest text-[#12A2FB]"
         >
           EMERGE
         </Link>
 
         <div className="hidden md:flex items-center gap-10 font-medium text-[#0f0f0f]">
-          <Link href="#sponsors" className="hover:text-[#12A2FB] transition text-lg">
+          <Link href="/#sponsors" className="hover:text-[#12A2FB] transition text-lg">
             Sponsors
           </Link>
-          <Link href="#team" className="hover:text-[#12A2FB] transition text-lg">
+          <Link href="/#team" className="hover:text-[#12A2FB] transition text-lg">
             Team
           </Link>
         </div>
@@ -63,10 +63,10 @@ export default function Navbar() {
           font-medium text-lg
           rounded-xl
         ">
-          <Link href="#about" className="block">About us</Link>
-          <Link href="#partners" className="block">Partners</Link>
-          <Link href="#sponsors" className="block">Sponsors</Link>
-          <Link href="#team" className="block">Team</Link>
+          <Link href="/#about" className="block" onClick={() => setOpen(false)}>About us</Link>
+          <Link href="/#partners" className="block" onClick={() => setOpen(false)}>Partners</Link>
+          <Link href="/#sponsors" className="block" onClick={() => setOpen(false)}>Sponsors</Link>
+          <Link href="/#team" className="block" onClick={() => setOpen(false)}>Team</Link>
         </div>
       )}
     </nav>

@@ -11,7 +11,7 @@ const bannerData = {
 const BeachsideChillBanner = () => {
   return (
     <section
-    id="contact"
+      id="contact"
       className="font-sans w-full py-16 sm:py-24 md:py-32 
                         bg-linear-to-br bg-[#12A2FB] 
                         shadow-2xl overflow-hidden"
@@ -39,6 +39,16 @@ const BeachsideChillBanner = () => {
         <p className="mt-8 text-base sm:text-lg text-xl text-white text-opacity-90 font-light tracking-wide max-w-xl mx-auto">
           {bannerData.address}
         </p>
+
+        {/* Contact Us Section */}
+        <div className="mt-10 mb-6">
+          <h3 className="text-2xl sm:text-3xl font-bold text-white mb-2 font-orbitron">
+            CONTACT US:
+          </h3>
+          <p className="text-lg text-white/90">
+            To Register/Book a Stall/Inquiry
+          </p>
+        </div>
 
         <div className="w-full flex flex-col justify-center items-center gap-3 py-4">
           <div className="flex justify-center items-center space-x-4">
